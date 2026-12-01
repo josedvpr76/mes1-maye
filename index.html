@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="stylesheet" href="style.css">
+    <title>1 mes Maye</title>
+</head>
+<body>
+    <div class="bg-blobs" aria-hidden="true">
+        <span class="blob b1"></span>
+        <span class="blob b2"></span>
+        <span class="blob b3"></span>
+    </div>
+    <main class="scene">
+        <div class="stage" id="stage">
+            <div class="glow" aria-hidden="true"></div>
+            <div class="flowers flowers--back" id="flowersBack" aria-hidden="true"></div>
+            <div class="cake" id="cake" aria-hidden="true"></div>
+            <div class="flowers flowers--front" id="flowersFront" aria-hidden="true"></div>
+            <div class="fx" id="fx" aria-hidden="true">
+                <span class="ripple" style="--y:93%; --d:0.55s"></span>
+                <span class="ripple" style="--y:64%; --d:1.35s"></span>
+                <span class="ripple" style="--y:46%; --d:2.15s"></span>
+                <span class="ripple" style="--y:29%; --d:2.95s"></span>
+                <span class="ripple" style="--y:14%; --d:3.75s"></span>
+            </div>
+        </div>
+        <div class="info">
+            <h1 class="title">Feliz 1 <span class="accent">mes Maye</span> ❤️</h1>
+            <button class="replay" id="replay" type="button">💜💜💜</button>
+        </div>
+    </main>
+    <div class="ambient" id="ambient" aria-hidden="true"></div>
+    <script src="assets/svg-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

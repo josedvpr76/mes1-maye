@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="65 555 470 285" width="470" height="285">
+  <defs>
+    <linearGradient id="whiteTier" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f3eef8" />
+      <stop offset="30%" stop-color="#ffffff" />
+      <stop offset="75%" stop-color="#faf7fc" />
+      <stop offset="100%" stop-color="#e5dced" />
+    </linearGradient>
+
+    <linearGradient id="purpleTier" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b3fa0" />
+      <stop offset="35%" stop-color="#8b5fbf" />
+      <stop offset="75%" stop-color="#7a4eb0" />
+      <stop offset="100%" stop-color="#532d80" />
+    </linearGradient>
+
+    <linearGradient id="standGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2dce8" />
+      <stop offset="35%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#f4f0f8" />
+      <stop offset="100%" stop-color="#cfc6d9" />
+    </linearGradient>
+
+    <linearGradient id="doveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b695db" />
+      <stop offset="50%" stop-color="#7c4fb3" />
+      <stop offset="100%" stop-color="#4e2a7a" />
+    </linearGradient>
+
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#2b1447" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <ellipse cx="300" cy="818" rx="125" ry="14" fill="#d8cfe3" opacity="0.7" />
+  <g id="pedestal" filter="url(#dropShadow)">
+    <path d="M 205,815 C 210,795 245,785 268,778 L 332,778 C 355,785 390,795 395,815 Z" fill="url(#standGrad)" stroke="#d2c7de" stroke-width="1.5"/>
+    <ellipse cx="300" cy="815" rx="95" ry="7" fill="#ebe5f2" />
+    <path d="M 268,778 C 282,730 284,660 250,612 L 350,612 C 316,660 318,730 332,778 Z" fill="url(#standGrad)" stroke="#d2c7de" stroke-width="1.5"/>
+    <ellipse cx="300" cy="735" rx="22" ry="5" fill="#ffffff" stroke="#cfc6d9" stroke-width="1.5"/>
+    <path d="M 75,585 Q 75,570 105,570 L 495,570 Q 525,570 525,585 L 525,602 
+             Q 510,616 495,602 Q 480,616 465,602 Q 450,616 435,602 Q 420,616 405,602 
+             Q 390,616 375,602 Q 360,616 345,602 Q 330,616 315,602 Q 300,616 285,602 
+             Q 270,616 255,602 Q 240,616 225,602 Q 210,616 195,602 Q 180,616 165,602 
+             Q 150,616 135,602 Q 120,616 105,602 Q 90,616 75,602 Z" 
+          fill="url(#standGrad)" stroke="#cfc6d9" stroke-width="1.5"/>
+    <rect x="108" y="562" width="384" height="8" rx="4" fill="#9b72cf" />
+  </g>
+</svg>

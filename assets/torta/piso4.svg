@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="190 25 220 115" width="220" height="115">
+  <defs>
+    <linearGradient id="whiteTier" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f3eef8" />
+      <stop offset="30%" stop-color="#ffffff" />
+      <stop offset="75%" stop-color="#faf7fc" />
+      <stop offset="100%" stop-color="#e5dced" />
+    </linearGradient>
+
+    <linearGradient id="purpleTier" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b3fa0" />
+      <stop offset="35%" stop-color="#8b5fbf" />
+      <stop offset="75%" stop-color="#7a4eb0" />
+      <stop offset="100%" stop-color="#532d80" />
+    </linearGradient>
+
+    <linearGradient id="standGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2dce8" />
+      <stop offset="35%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#f4f0f8" />
+      <stop offset="100%" stop-color="#cfc6d9" />
+    </linearGradient>
+
+    <linearGradient id="doveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b695db" />
+      <stop offset="50%" stop-color="#7c4fb3" />
+      <stop offset="100%" stop-color="#4e2a7a" />
+    </linearGradient>
+
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#2b1447" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <g id="cake-topper" filter="url(#dropShadow)">
+    <path d="M 300,130 C 282,112 268,94 282,80 C 291,72 298,78 300,85 C 302,78 309,72 318,80 C 332,94 318,112 300,130 Z" 
+          fill="none" stroke="#8558ba" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 300,130 C 282,112 268,94 282,80 C 291,72 298,78 300,85 C 302,78 309,72 318,80 C 332,94 318,112 300,130 Z" 
+          fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="2,5"/>
+    <g fill="url(#doveGrad)" stroke="#44216e" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M 284,82 C 276,78 270,83 272,90 C 262,96 250,104 236,118 C 232,122 238,127 244,123 C 258,112 272,104 280,96 C 284,91 286,86 284,82 Z"/>
+      <polygon points="284,83 291,85 284,88" fill="#cbb0eb"/>
+      <path d="M 268,90 C 265,68 262,46 254,32 C 251,42 252,55 256,68 C 248,54 244,44 242,38 C 242,52 246,66 252,78 Z"/>
+      <path d="M 262,94 C 242,78 220,66 202,58 C 206,68 216,76 226,82 C 214,77 206,74 202,72 C 210,82 222,88 234,92 C 222,90 214,89 210,89 C 222,97 238,101 254,101 Z"/>
+      <circle cx="277" cy="84" r="1.5" fill="#ffffff" stroke="none"/>
+    </g>
+    <g fill="url(#doveGrad)" stroke="#44216e" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M 316,82 C 324,78 330,83 328,90 C 338,96 350,104 364,118 C 368,122 362,127 356,123 C 342,112 328,104 320,96 C 316,91 314,86 316,82 Z"/>
+      <polygon points="316,83 309,85 316,88" fill="#cbb0eb"/>
+      <path d="M 332,90 C 335,68 338,46 346,32 C 349,42 348,55 344,68 C 352,54 356,44 358,38 C 358,52 354,66 348,78 Z"/>
+      <path d="M 338,94 C 358,78 380,66 398,58 C 394,68 384,76 374,82 C 386,77 394,74 398,72 C 390,82 378,88 366,92 C 378,90 386,89 390,89 C 378,97 362,101 346,101 Z"/>
+      <circle cx="323" cy="84" r="1.5" fill="#ffffff" stroke="none"/>
+    </g>
+  </g>
+</svg>

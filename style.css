@@ -1,0 +1,692 @@
+/* Hoja de estilos [No usar] */
+
+:root {
+    --cream: #f7ecff;
+    --orchid: #c648e0;
+    --pink: #ff5fc8;
+    --gold: #ffd9a8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--cream);
+    background:
+        radial-gradient(120% 80% at 50% 6%, #3d1a52 0%, #24102f 44%, #120a1b 100%),
+        #120a1b;
+    overflow-x: hidden;
+    overflow-x: clip;
+    min-height: 100vh;
+    min-height: 100svh;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+/* ---------- Fondos suaves ---------- */
+.bg-blobs {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    opacity: 0.5;
+    animation: drift 18s ease-in-out infinite alternate;
+}
+
+.b1 {
+    width: 46vmin;
+    height: 46vmin;
+    left: -8vmin;
+    top: 6vmin;
+    background: #b628d6;
+}
+
+.b2 {
+    width: 38vmin;
+    height: 38vmin;
+    right: -7vmin;
+    top: 26vmin;
+    background: #ff3fa4;
+    opacity: 0.32;
+    animation-delay: -6s;
+}
+
+.b3 {
+    width: 54vmin;
+    height: 54vmin;
+    left: 30%;
+    bottom: -20vmin;
+    background: #6a2bd0;
+    opacity: 0.35;
+    animation-delay: -11s;
+}
+
+@keyframes drift {
+    from { transform: translate3d(0, 0, 0) scale(1); }
+    to   { transform: translate3d(2vmin, -3vmin, 0) scale(1.08); }
+}
+
+/* ---------- Escena ---------- */
+.scene {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(4px, 1.6svh, 20px);
+    /* los tulipanes rotados sobresalen del escenario: que no abran scroll lateral */
+    overflow-x: clip;
+    padding:
+        max(12px, env(safe-area-inset-top))
+        max(12px, env(safe-area-inset-right))
+        max(12px, env(safe-area-inset-bottom))
+        max(12px, env(safe-area-inset-left));
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(4px, 1.4svh, 18px);
+}
+
+/* El alto manda: 50svh deja lugar al título y al botón sin scroll. */
+.stage {
+    position: relative;
+    width: min(92vw, 50svh, 440px);
+    aspect-ratio: 600 / 850;
+    isolation: isolate;
+    flex: 0 0 auto;
+}
+
+.glow {
+    position: absolute;
+    left: 50%;
+    top: 52%;
+    z-index: 0;
+    width: 80%;
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle,
+            rgba(198, 72, 224, 0.30),
+            rgba(255, 95, 200, 0.11) 46%,
+            transparent 68%);
+    filter: blur(6px);
+    pointer-events: none;
+}
+
+.play .glow {
+    animation: glowIn 1.6s ease-out 0.4s both;
+}
+
+@keyframes glowIn {
+    from { opacity: 0; transform: translate(-50%, -50%) scale(0.7); }
+    to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+/* ---------- Torta: un SVG por piso ---------- */
+.cake {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+}
+
+.layer {
+    position: absolute;
+    inset: 0;
+    opacity: 1;
+    transform-origin: 50% var(--oy, 50%);
+    will-change: transform, opacity;
+}
+
+.layer-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.play .layer {
+    animation: layerIn 0.85s cubic-bezier(0.22, 0.9, 0.28, 1.06) var(--d) both;
+}
+
+@keyframes layerIn {
+    0%   { opacity: 0; transform: translate3d(0, -4%, 0) scale(1.05); }
+    55%  { opacity: 1; }
+    80%  { transform: translate3d(0, 0.6%, 0) scale(0.997); }
+    100% { opacity: 1; transform: none; }
+}
+
+.done .cake {
+    animation: cakeFloat 7s ease-in-out infinite;
+}
+
+@keyframes cakeFloat {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-6px); }
+}
+
+/* ---------- Tulipanes ---------- */
+.flowers {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.flowers--back { z-index: 1; }
+.flowers--front { z-index: 3; }
+
+.flower {
+    position: absolute;
+    opacity: 1;
+    transform: rotate(var(--r, 0deg));
+    transform-origin: 50% 100%;
+}
+
+.flower-inner {
+    position: relative;
+    width: 100%;
+    transform-origin: 50% 100%;
+}
+
+.flower svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.play .flower {
+    animation: flowerIn 0.8s ease-out var(--d) both;
+}
+
+@keyframes flowerIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.done .flower-inner {
+    animation: sway 5.5s ease-in-out var(--sd, 0s) infinite alternate;
+}
+
+@keyframes sway {
+    from { transform: rotate(-1.8deg); }
+    to   { transform: rotate(2deg); }
+}
+
+/* tallo: se dibuja de abajo hacia arriba */
+.stem {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+.play .stem {
+    animation: draw 1s cubic-bezier(0.5, 0.1, 0.3, 1) calc(var(--d) + 0.05s) both;
+}
+
+@keyframes draw {
+    from { stroke-dashoffset: 1; }
+    to   { stroke-dashoffset: 0; }
+}
+
+/* hojas: brotan desde el tallo */
+.leaf {
+    transform-box: view-box;
+    opacity: 1;
+}
+
+.leaf--left {
+    transform-origin: 101px 285px;
+    --lr: -14deg;
+    --ld: 0.12s;
+}
+
+.leaf--right {
+    transform-origin: 100px 262px;
+    --lr: 14deg;
+    --ld: 0s;
+}
+
+.play .leaf {
+    animation: leafIn 0.7s cubic-bezier(0.2, 0.9, 0.25, 1.45)
+        calc(var(--d) + 0.5s + var(--ld, 0s)) both;
+}
+
+@keyframes leafIn {
+    0%   { opacity: 0; transform: scale(0.15) rotate(var(--lr, 0deg)); }
+    70%  { opacity: 1; }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+.vein {
+    opacity: 1;
+}
+
+.play .vein {
+    animation: fadeIn 0.5s ease-out calc(var(--d) + 0.85s) both;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* la flor: se abre con un pequeño rebote */
+.head {
+    transform-box: view-box;
+    transform-origin: 100px 138px;
+    opacity: 1;
+}
+
+.play .head {
+    animation: headIn 0.95s cubic-bezier(0.18, 0.9, 0.25, 1.25)
+        calc(var(--d) + 0.55s) both;
+}
+
+@keyframes headIn {
+    0%   { opacity: 0; transform: scale(0.1) rotate(-16deg); }
+    40%  { opacity: 1; }
+    72%  { transform: scale(1.06) rotate(2deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+.petal {
+    transform-box: view-box;
+}
+
+.play .petal {
+    animation: petalIn 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.5)
+        calc(var(--d) + 0.72s + var(--pd, 0s)) both;
+}
+
+@keyframes petalIn {
+    from { opacity: 0.2; transform: scale(0.35); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+/* ---------- Lirios ---------- */
+.lily-stem {
+    transform-box: view-box;
+    transform-origin: 268px 732px;
+    opacity: 1;
+}
+
+.play .lily-stem {
+    animation: lilyStemIn 1.05s cubic-bezier(0.3, 0.9, 0.3, 1) calc(var(--d) + 0.05s) both;
+}
+
+@keyframes lilyStemIn {
+    0%   { opacity: 0; transform: scale(0.8); }
+    45%  { opacity: 1; }
+    100% { opacity: 1; transform: none; }
+}
+
+/* la corola se abre desde el centro de la flor */
+.lily-bloom {
+    transform-box: view-box;
+    transform-origin: 300px 300px;
+    opacity: 1;
+}
+
+.play .lily-bloom--back {
+    animation: lilyBloomIn 0.9s cubic-bezier(0.18, 0.9, 0.25, 1.25) calc(var(--d) + 0.4s) both;
+}
+
+.play .lily-bloom--front {
+    animation: lilyBloomIn 0.9s cubic-bezier(0.18, 0.9, 0.25, 1.25) calc(var(--d) + 0.55s) both;
+}
+
+.play .lily-bloom--core {
+    animation: fadeIn 0.7s ease-out calc(var(--d) + 0.78s) both;
+}
+
+@keyframes lilyBloomIn {
+    0%   { opacity: 0; transform: scale(0.32) rotate(-9deg); }
+    55%  { opacity: 1; }
+    78%  { transform: scale(1.045) rotate(1.5deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+.lily-bud {
+    transform-box: view-box;
+    transform-origin: 342px 512px;
+}
+
+.play .lily-bud {
+    animation: lilyBudIn 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.4) calc(var(--d) + 0.3s) both;
+}
+
+@keyframes lilyBudIn {
+    0%   { opacity: 0; transform: scale(0.3); }
+    100% { opacity: 1; transform: none; }
+}
+
+/* ---------- Destellos de "colocación" ---------- */
+.fx {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    pointer-events: none;
+}
+
+.ripple {
+    position: absolute;
+    left: 50%;
+    top: var(--y);
+    width: 36%;
+    height: 2.6%;
+    border-radius: 50%;
+    border: 1.5px solid rgba(232, 168, 255, 0.65);
+    box-shadow: 0 0 18px rgba(198, 72, 224, 0.35);
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.4);
+}
+
+.play .ripple {
+    animation: ripple 1.1s ease-out var(--d) both;
+}
+
+@keyframes ripple {
+    0%   { opacity: 0; transform: translate(-50%, -50%) scale(0.35); }
+    25%  { opacity: 0.9; }
+    100% { opacity: 0; transform: translate(-50%, -50%) scale(1.45); }
+}
+
+.twinkle {
+    position: absolute;
+    width: var(--s, 8px);
+    height: var(--s, 8px);
+    left: var(--x);
+    top: var(--y);
+    border-radius: 50%;
+    background: radial-gradient(circle,
+            #ffffff,
+            rgba(255, 214, 255, 0.6) 40%,
+            transparent 70%);
+    opacity: 0;
+}
+
+.play .twinkle {
+    animation: twinkle 2.6s ease-in-out var(--d) infinite;
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0; transform: scale(0.6); }
+    50%      { opacity: 1; transform: scale(1); }
+}
+
+/* ---------- Título y botón ---------- */
+.title {
+    position: relative;
+    z-index: 5;
+    margin: 0;
+    text-align: center;
+    font-weight: 400;
+    font-size: clamp(1.45rem, 6vw, 2.5rem);
+    line-height: 1.2;
+    letter-spacing: 0.06em;
+    color: #fdf3ff;
+    text-wrap: balance;
+    text-shadow:
+        0 0 18px rgba(255, 95, 200, 0.45),
+        0 2px 0 rgba(0, 0, 0, 0.25);
+}
+
+.title .accent {
+    background: linear-gradient(90deg, var(--gold), #ff8fd8 55%, #c48bff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.play .title {
+    animation: titleIn 1.2s cubic-bezier(0.2, 0.9, 0.25, 1.1) 4.55s both;
+}
+
+@keyframes titleIn {
+    from { opacity: 0; transform: translateY(14px) scale(0.94); letter-spacing: 0.24em; }
+    to   { opacity: 1; transform: none; letter-spacing: 0.06em; }
+}
+
+.replay {
+    position: relative;
+    z-index: 5;
+    margin-top: 2px;
+    min-height: 44px;
+    padding: 0.55em 1.35em;
+    font: inherit;
+    font-size: clamp(0.8rem, 3.4vw, 0.92rem);
+    letter-spacing: 0.08em;
+    color: #f3e6ff;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(232, 190, 255, 0.35);
+    border-radius: 999px;
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    transition: background 0.25s ease, transform 0.2s ease, border-color 0.25s ease;
+}
+
+.replay:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 190, 235, 0.6);
+    transform: translateY(-1px);
+}
+
+.replay:active {
+    transform: translateY(1px) scale(0.98);
+}
+
+.replay:focus-visible {
+    outline: 2px solid rgba(255, 150, 225, 0.8);
+    outline-offset: 3px;
+}
+
+.play .replay {
+    animation: fadeUp 0.6s ease-out 5.3s both;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: none; }
+}
+
+/* ---------- Pétalos flotando por toda la página ---------- */
+.ambient {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.petal-float {
+    position: absolute;
+    top: -8%;
+    width: var(--w, 10px);
+    height: var(--w, 10px);
+    border-radius: 60% 40% 55% 45% / 60% 55% 45% 40%;
+    background: linear-gradient(160deg, #ff9fe0, #c93ad0);
+    box-shadow: 0 0 8px rgba(255, 120, 220, 0.45);
+    opacity: 0;
+    animation: fall var(--dur, 9s) linear var(--delay, 0s) infinite;
+}
+
+@keyframes fall {
+    0%   { opacity: 0; transform: translate3d(0, -10vh, 0) rotate(0deg); }
+    10%  { opacity: 0.85; }
+    90%  { opacity: 0.5; }
+    100% { opacity: 0; transform: translate3d(var(--dx, 30px), 112vh, 0) rotate(var(--rot, 300deg)); }
+}
+
+/* ---------- Estrellas del final ---------- */
+.star {
+    position: absolute;
+    z-index: 1;
+    opacity: 0;
+    transform-origin: 50% 50%;
+    pointer-events: none;
+}
+
+.star-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    filter: drop-shadow(0 0 5px rgba(255, 214, 140, 0.45));
+}
+
+.star-svg path {
+    fill: #ffe7ad;
+}
+
+.done .star {
+    animation: starIn 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.35) var(--d, 0.2s) both;
+}
+
+@keyframes starIn {
+    0%   { opacity: 0; transform: scale(0.2) rotate(-45deg); }
+    60%  { opacity: 1; }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+/* Un destello fuerte por segundo, cada 5 segundos (todas a la vez). */
+.done .star-svg {
+    animation: starShine 5s ease-in-out 1.1s infinite;
+}
+
+@keyframes starShine {
+    0%, 3% {
+        opacity: 0.5;
+        transform: scale(1);
+        filter: drop-shadow(0 0 5px rgba(255, 214, 140, 0.45));
+    }
+    8% {
+        opacity: 1;
+        transform: scale(1.35);
+        filter: drop-shadow(0 0 16px rgba(255, 240, 190, 0.95))
+                drop-shadow(0 0 30px rgba(255, 170, 235, 0.65));
+    }
+    19% {
+        opacity: 1;
+        transform: scale(1.28);
+        filter: drop-shadow(0 0 14px rgba(255, 240, 190, 0.9))
+                drop-shadow(0 0 26px rgba(255, 170, 235, 0.55));
+    }
+    26%, 100% {
+        opacity: 0.55;
+        transform: scale(1);
+        filter: drop-shadow(0 0 5px rgba(255, 214, 140, 0.45));
+    }
+}
+
+/* ---------- Accesibilidad: sin movimiento ---------- */
+@media (prefers-reduced-motion: reduce) {
+    .play .layer,
+    .play .flower,
+    .play .stem,
+    .play .leaf,
+    .play .head,
+    .play .petal,
+    .play .vein,
+    .play .lily-stem,
+    .play .lily-bloom--back,
+    .play .lily-bloom--front,
+    .play .lily-bloom--core,
+    .play .lily-bud,
+    .play .ripple,
+    .play .twinkle,
+    .play .title,
+    .play .replay,
+    .play .glow,
+    .done .cake,
+    .done .flower-inner,
+    .bg-blobs .blob,
+    .petal-float {
+        animation: none !important;
+    }
+
+    .petal-float,
+    .twinkle {
+        display: none;
+    }
+
+    /* las estrellas se quedan dibujadas, quietas y visibles */
+    .done .star {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ===========================================================
+   Celular: pantallas angostas, poca altura y modo apaisado
+   =========================================================== */
+
+/* Teléfonos angostos (iPhone SE, Android chicos) */
+@media (max-width: 380px) {
+    .title {
+        font-size: 1.3rem;
+        letter-spacing: 0.03em;
+    }
+
+    .replay {
+        padding: 0.5em 1.15em;
+    }
+
+    .stage {
+        width: min(94vw, 48svh, 420px);
+    }
+}
+
+/* Menos partículas y blurs más baratos en celular */
+@media (max-width: 560px) {
+    .blob {
+        filter: blur(46px);
+    }
+
+    .petal-float:nth-child(2n) {
+        display: none;
+    }
+}
+
+/* Celular apaisado o ventanas bajas: título al costado */
+@media (orientation: landscape) and (max-height: 560px) {
+    .scene {
+        flex-direction: row;
+        gap: clamp(16px, 5vw, 48px);
+    }
+
+    .info {
+        align-items: flex-start;
+        text-align: left;
+        max-width: 34vw;
+    }
+
+    .title {
+        font-size: clamp(1.1rem, 4.6vh, 1.7rem);
+        text-align: left;
+    }
+
+    .stage {
+        width: auto;
+        height: min(88svh, 560px);
+    }
+}

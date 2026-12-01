@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 780" width="600" height="780">
+  <defs>
+    
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f5f4ec" />
+      <stop offset="65%" stop-color="#f8f7f2" />
+      <stop offset="100%" stop-color="#f4f3ed" />
+    </radialGradient>
+
+    
+    <linearGradient id="petalFrontLeft" x1="85%" y1="15%" x2="10%" y2="85%">
+      <stop offset="0%" stop-color="#b5c782" />
+      <stop offset="22%" stop-color="#e3ebd0" />
+      <stop offset="48%" stop-color="#fafaf7" />
+      <stop offset="85%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e4e6df" />
+    </linearGradient>
+
+    <linearGradient id="petalFrontRight" x1="15%" y1="15%" x2="90%" y2="85%">
+      <stop offset="0%" stop-color="#b2c47e" />
+      <stop offset="24%" stop-color="#e1e9cd" />
+      <stop offset="52%" stop-color="#fcfcfa" />
+      <stop offset="88%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#dfe2da" />
+    </linearGradient>
+
+    <linearGradient id="petalTopLeft" x1="70%" y1="90%" x2="25%" y2="10%">
+      <stop offset="0%" stop-color="#adc078" />
+      <stop offset="25%" stop-color="#e4ecd2" />
+      <stop offset="55%" stop-color="#fcfcfa" />
+      <stop offset="90%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e5dd" />
+    </linearGradient>
+
+    
+    <linearGradient id="petalBackTopRight" x1="25%" y1="90%" x2="75%" y2="10%">
+      <stop offset="0%" stop-color="#9db368" />
+      <stop offset="28%" stop-color="#dce5c7" />
+      <stop offset="62%" stop-color="#f7f8f4" />
+      <stop offset="100%" stop-color="#d8ddd2" />
+    </linearGradient>
+
+    <linearGradient id="petalBackLeft" x1="95%" y1="55%" x2="5%" y2="40%">
+      <stop offset="0%" stop-color="#a2b76d" />
+      <stop offset="26%" stop-color="#dfe7cb" />
+      <stop offset="60%" stop-color="#f9faf6" />
+      <stop offset="100%" stop-color="#d7dcd1" />
+    </linearGradient>
+
+    <linearGradient id="petalBackRight" x1="5%" y1="55%" x2="95%" y2="45%">
+      <stop offset="0%" stop-color="#9fb46a" />
+      <stop offset="28%" stop-color="#dde6c8" />
+      <stop offset="65%" stop-color="#f8f9f5" />
+      <stop offset="100%" stop-color="#d6dbd0" />
+    </linearGradient>
+
+    
+    <linearGradient id="petalFold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5e9de" />
+      <stop offset="50%" stop-color="#cdd4c4" />
+      <stop offset="100%" stop-color="#b8c2ae" />
+    </linearGradient>
+
+    
+    <linearGradient id="stemGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5a7644" />
+      <stop offset="45%" stop-color="#8ba66b" />
+      <stop offset="80%" stop-color="#6b8850" />
+      <stop offset="100%" stop-color="#486135" />
+    </linearGradient>
+
+    <linearGradient id="leafGradMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8da872" />
+      <stop offset="45%" stop-color="#64824d" />
+      <stop offset="85%" stop-color="#4a6637" />
+      <stop offset="100%" stop-color="#385028" />
+    </linearGradient>
+
+    <linearGradient id="leafGradDark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#435d32" />
+      <stop offset="55%" stop-color="#5d7a47" />
+      <stop offset="100%" stop-color="#859f6b" />
+    </linearGradient>
+
+    <linearGradient id="budGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9cb578" />
+      <stop offset="45%" stop-color="#dce4c9" />
+      <stop offset="85%" stop-color="#f4f6ee" />
+      <stop offset="100%" stop-color="#c3d1a5" />
+    </linearGradient>
+
+    
+    <linearGradient id="antherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4a226" />
+      <stop offset="55%" stop-color="#d46b14" />
+      <stop offset="100%" stop-color="#8f3b07" />
+    </linearGradient>
+
+    
+    <filter id="watercolorBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+  </defs>
+
+  
+  <rect width="600" height="780" fill="url(#bgGlow)" />
+  <g id="acuarela-fondo" filter="url(#watercolorBlur)" opacity="0.45">
+    <ellipse cx="315" cy="285" rx="165" ry="150" fill="#e6eadc" />
+    <ellipse cx="215" cy="465" rx="95" ry="85" fill="#e8ece0" />
+    <ellipse cx="385" cy="455" rx="90" ry="75" fill="#e5e9dc" />
+  </g>
+
+  
+  <g id="salpicaduras" fill="#d9b45b" opacity="0.55">
+    <circle cx="145" cy="185" r="3" />
+    <circle cx="160" cy="183" r="1.5" />
+    <circle cx="142" cy="168" r="1.2" />
+    <circle cx="452" cy="175" r="3.5" />
+    <circle cx="468" cy="162" r="1.6" />
+    <circle cx="480" cy="180" r="1.8" />
+    <circle cx="445" cy="195" r="1.3" />
+    <circle cx="170" cy="422" r="2.5" />
+    <circle cx="155" cy="435" r="1.4" />
+    <circle cx="425" cy="495" r="2.6" />
+    <circle cx="412" cy="508" r="1.4" />
+  </g>
+
+  
+  <g id="tallo-y-hojas">
+    
+    <path d="M 355 375 C 415 352, 470 352, 505 362 C 465 368, 420 385, 365 405 Z" fill="url(#leafGradDark)" stroke="#3e562d" stroke-width="1.2" />
+    <path d="M 365 390 Q 435 368 498 362" fill="none" stroke="#a2ba88" stroke-width="1" opacity="0.6" />
+
+    
+    <path d="M 245 405 C 180 385, 115 385, 58 408 C 115 415, 175 432, 238 450 Z" fill="url(#leafGradDark)" stroke="#3e562d" stroke-width="1.2" />
+    <path d="M 235 426 Q 150 404 65 408" fill="none" stroke="#a2ba88" stroke-width="1" opacity="0.65" />
+
+    
+    <path d="M 273 595 Q 312 548 345 505" fill="none" stroke="url(#stemGrad)" stroke-width="6.5" stroke-linecap="round" />
+
+    
+    <g id="capullo">
+      <path d="M 342 508 C 350 468, 412 422, 476 404 C 483 403, 484 412, 478 422 C 455 465, 395 512, 348 516 Z" fill="url(#budGrad)" stroke="#5b7346" stroke-width="1.4" />
+      
+      <path d="M 346 510 Q 405 462 478 408" fill="none" stroke="#7d9663" stroke-width="1.2" />
+      <path d="M 345 507 Q 392 448 468 406" fill="none" stroke="#9eb385" stroke-width="0.9" opacity="0.8" />
+      <path d="M 348 513 Q 412 478 475 416" fill="none" stroke="#9eb385" stroke-width="0.9" opacity="0.8" />
+    </g>
+
+    
+    <path d="M 268 380 C 260 495, 278 615, 255 732" fill="none" stroke="url(#stemGrad)" stroke-width="11" stroke-linecap="round" />
+    <path d="M 266 385 C 258 495, 275 615, 253 728" fill="none" stroke="#a5be89" stroke-width="2" opacity="0.55" />
+
+    
+    <path d="M 263 535 C 215 510, 155 495, 102 496 C 148 516, 198 545, 262 565 Z" fill="url(#leafGradDark)" stroke="#3e562d" stroke-width="1.3" />
+    <path d="M 260 548 Q 185 518 108 498" fill="none" stroke="#9ab380" stroke-width="1.1" opacity="0.65" />
+
+    
+    <path d="M 267 522 C 285 480, 298 442, 310 412 C 318 445, 314 488, 272 542 Z" fill="url(#leafGradMain)" stroke="#3e562d" stroke-width="1.3" />
+    <path d="M 271 530 Q 294 475 309 418" fill="none" stroke="#a9c18e" stroke-width="1.1" opacity="0.7" />
+
+    
+    <path d="M 268 555 C 210 542, 158 588, 144 685 C 175 635, 218 598, 268 585 Z" fill="url(#leafGradMain)" stroke="#3b532b" stroke-width="1.4" />
+    <path d="M 266 568 C 212 562, 172 604, 147 678" fill="none" stroke="#b3ca99" stroke-width="1.5" opacity="0.8" />
+    <path d="M 255 562 C 208 556, 172 592, 154 652" fill="none" stroke="#425b31" stroke-width="0.9" opacity="0.6" />
+
+    
+    <path d="M 272 612 C 335 588, 412 596, 468 638 C 412 622, 345 622, 270 642 Z" fill="url(#leafGradMain)" stroke="#3b532b" stroke-width="1.4" />
+    <path d="M 272 626 C 338 606, 405 612, 462 636" fill="none" stroke="#b3ca99" stroke-width="1.5" opacity="0.8" />
+  </g>
+
+  
+  <g id="petalos-posteriores">
+    
+    <path d="M 285 288 C 295 215, 330 142, 386 108 C 398 115, 408 124, 424 126 C 436 128, 438 140, 425 152 C 405 175, 418 232, 392 272 C 365 302, 322 305, 285 288 Z" fill="url(#petalBackTopRight)" stroke="#7a8272" stroke-width="1.4" stroke-linejoin="round" />
+    
+    <path d="M 424 126 C 414 138, 412 152, 418 164 C 428 152, 438 136, 424 126 Z" fill="url(#petalFold)" stroke="#7a8272" stroke-width="1.1" />
+    
+    <path d="M 294 282 C 325 222, 362 162, 404 124" fill="none" stroke="#b5c29d" stroke-width="2.2" opacity="0.85" />
+    <path d="M 304 284 C 338 232, 372 178, 410 142" fill="none" stroke="#cfd6c5" stroke-width="1" opacity="0.7" />
+    <path d="M 290 272 C 314 214, 344 156, 384 118" fill="none" stroke="#cfd6c5" stroke-width="1" opacity="0.7" />
+
+    
+    <path d="M 275 302 C 218 242, 148 205, 88 228 C 68 238, 62 258, 66 284 C 68 296, 62 308, 72 318 C 82 325, 84 310, 82 296 C 122 278, 175 304, 224 316 C 248 320, 264 314, 275 302 Z" fill="url(#petalBackLeft)" stroke="#7a8272" stroke-width="1.4" stroke-linejoin="round" />
+    
+    <path d="M 66 284 C 74 294, 82 304, 78 318 C 68 316, 62 302, 66 284 Z" fill="url(#petalFold)" stroke="#7a8272" stroke-width="1.1" />
+    
+    <path d="M 266 302 C 205 264, 138 248, 74 268" fill="none" stroke="#b5c29d" stroke-width="2.2" opacity="0.85" />
+    <path d="M 260 294 C 202 252, 142 232, 82 248" fill="none" stroke="#cfd6c5" stroke-width="1" opacity="0.7" />
+    <path d="M 258 308 C 202 278, 144 268, 86 285" fill="none" stroke="#cfd6c5" stroke-width="1" opacity="0.7" />
+
+    
+    <path d="M 304 298 C 365 252, 438 240, 502 264 C 526 274, 536 292, 535 314 C 534 326, 548 332, 542 342 C 534 352, 514 348, 494 348 C 446 350, 396 385, 344 378 C 320 374, 306 352, 304 298 Z" fill="url(#petalBackRight)" stroke="#7a8272" stroke-width="1.4" stroke-linejoin="round" />
+    
+    <path d="M 314 304 C 385 288, 458 296, 534 334" fill="none" stroke="#b5c29d" stroke-width="2.2" opacity="0.85" />
+    <path d="M 320 296 C 388 274, 456 276, 526 308" fill="none" stroke="#cfd6c5" stroke-width="1" opacity="0.7" />
+    <path d="M 322 314 C 386 306, 448 318, 508 342" fill="none" stroke="#cfd6c5" stroke-width="1" opacity="0.7" />
+  </g>
+
+  
+  <g id="petalos-frontales">
+    
+    <path d="M 282 292 C 232 268, 184 218, 184 162 C 184 136, 166 118, 174 106 C 184 96, 206 96, 224 102 C 254 112, 286 144, 304 184 C 318 218, 306 264, 282 292 Z" fill="url(#petalTopLeft)" stroke="#747c6d" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <path d="M 280 284 C 256 218, 228 158, 198 104" fill="none" stroke="#b8c5a0" stroke-width="2.4" opacity="0.85" />
+    <path d="M 272 282 C 242 222, 212 168, 184 122" fill="none" stroke="#d2d8c9" stroke-width="1.1" opacity="0.75" />
+    <path d="M 286 276 C 268 214, 248 158, 224 112" fill="none" stroke="#d2d8c9" stroke-width="1.1" opacity="0.75" />
+
+    
+    <path d="M 274 304 C 228 294, 174 316, 162 362 C 154 392, 162 424, 158 452 C 156 468, 172 478, 192 480 C 216 482, 232 456, 256 436 C 286 412, 326 382, 318 342 C 312 318, 294 308, 274 304 Z" fill="url(#petalFrontLeft)" stroke="#747c6d" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <path d="M 272 312 C 234 362, 202 418, 184 476" fill="none" stroke="#b8c5a0" stroke-width="2.4" opacity="0.85" />
+    <path d="M 262 310 C 220 354, 186 404, 168 462" fill="none" stroke="#d2d8c9" stroke-width="1.1" opacity="0.75" />
+    <path d="M 282 318 C 248 368, 222 416, 206 468" fill="none" stroke="#d2d8c9" stroke-width="1.1" opacity="0.75" />
+
+    
+    <path d="M 302 332 C 322 332, 358 334, 392 342 C 426 350, 448 378, 456 416 C 462 444, 434 468, 422 488 C 414 494, 412 480, 406 472 C 378 464, 344 422, 318 374 C 306 354, 298 342, 302 332 Z" fill="url(#petalFrontRight)" stroke="#747c6d" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <path d="M 406 472 C 414 466, 422 472, 422 488 C 414 492, 408 482, 406 472 Z" fill="url(#petalFold)" stroke="#747c6d" stroke-width="1.1" />
+    
+    <path d="M 308 338 C 354 378, 394 424, 416 474" fill="none" stroke="#b8c5a0" stroke-width="2.4" opacity="0.85" />
+    <path d="M 318 336 C 368 368, 410 408, 436 454" fill="none" stroke="#d2d8c9" stroke-width="1.1" opacity="0.75" />
+    <path d="M 306 348 C 344 388, 378 428, 398 466" fill="none" stroke="#d2d8c9" stroke-width="1.1" opacity="0.75" />
+  </g>
+
+  
+  <g id="pecas-botanicas" fill="#7c8f52" opacity="0.75">
+    
+    <ellipse cx="255" cy="262" rx="1.6" ry="1" transform="rotate(-35 255 262)" />
+    <ellipse cx="242" cy="248" rx="1.8" ry="1.1" transform="rotate(-40 242 248)" />
+    <ellipse cx="232" cy="235" rx="1.4" ry="0.9" transform="rotate(-45 232 235)" />
+    <ellipse cx="248" cy="236" rx="1.5" ry="0.9" transform="rotate(-35 248 236)" />
+    <ellipse cx="264" cy="246" rx="1.4" ry="0.9" transform="rotate(-30 264 246)" />
+    
+    <ellipse cx="236" cy="288" rx="1.7" ry="1" transform="rotate(-15 236 288)" />
+    <ellipse cx="218" cy="282" rx="1.5" ry="0.9" transform="rotate(-15 218 282)" />
+    <ellipse cx="225" cy="296" rx="1.4" ry="0.9" transform="rotate(-10 225 296)" />
+    
+    <ellipse cx="258" cy="326" rx="1.8" ry="1.1" transform="rotate(45 258 326)" />
+    <ellipse cx="244" cy="340" rx="1.6" ry="1" transform="rotate(50 244 340)" />
+    <ellipse cx="268" cy="342" rx="1.7" ry="1" transform="rotate(55 268 342)" />
+    <ellipse cx="252" cy="356" rx="1.4" ry="0.9" transform="rotate(50 252 356)" />
+    <ellipse cx="232" cy="352" rx="1.3" ry="0.8" transform="rotate(45 232 352)" />
+    
+    <ellipse cx="322" cy="348" rx="1.7" ry="1" transform="rotate(-45 322 348)" />
+    <ellipse cx="338" cy="358" rx="1.8" ry="1.1" transform="rotate(-40 338 358)" />
+    <ellipse cx="352" cy="366" rx="1.4" ry="0.9" transform="rotate(-35 352 366)" />
+    <ellipse cx="332" cy="368" rx="1.5" ry="0.9" transform="rotate(-45 332 368)" />
+    
+    <ellipse cx="342" cy="316" rx="1.7" ry="1" transform="rotate(15 342 316)" />
+    <ellipse cx="362" cy="314" rx="1.6" ry="1" transform="rotate(12 362 314)" />
+    <ellipse cx="378" cy="318" rx="1.3" ry="0.8" transform="rotate(10 378 318)" />
+    <ellipse cx="354" cy="325" rx="1.4" ry="0.9" transform="rotate(18 354 325)" />
+  </g>
+
+  
+  <g id="estambres-y-pistilo">
+    
+    <path d="M 272 298 C 282 288, 298 292, 304 306 C 300 322, 282 324, 272 298 Z" fill="#8fa661" opacity="0.65" />
+
+    
+    <path d="M 282 302 C 276 264, 278 228, 286 206" fill="none" stroke="#8ba35c" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 285 305 C 292 272, 300 245, 310 226" fill="none" stroke="#8ba35c" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 288 308 C 314 268, 342 232, 366 212" fill="none" stroke="#8ba35c" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 292 312 C 326 286, 358 262, 384 246" fill="none" stroke="#8ba35c" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 294 316 C 322 302, 344 292, 362 285" fill="none" stroke="#8ba35c" stroke-width="2.2" stroke-linecap="round" />
+
+    
+    <path d="M 286 306 C 304 260, 326 218, 346 184" fill="none" stroke="#7c964d" stroke-width="5" stroke-linecap="round" />
+    <path d="M 287 304 C 305 258, 327 216, 345 184" fill="none" stroke="#b9ce8c" stroke-width="1.8" stroke-linecap="round" />
+
+    
+    <g transform="translate(347, 181) rotate(26)">
+      <ellipse cx="-5" cy="-2" rx="6.5" ry="4.5" fill="#c7d89e" stroke="#61783b" stroke-width="1.3" />
+      <ellipse cx="5" cy="-2" rx="6.5" ry="4.5" fill="#c7d89e" stroke="#61783b" stroke-width="1.3" />
+      <ellipse cx="0" cy="-6" rx="6.5" ry="4.8" fill="#dbe6be" stroke="#61783b" stroke-width="1.3" />
+    </g>
+
+    
+    
+    <g transform="translate(284, 212) rotate(12)">
+      <rect x="-4.5" y="-17" width="9" height="34" rx="4.5" fill="url(#antherGrad)" stroke="#6e2c05" stroke-width="1.2" />
+      <line x1="-1.2" y1="-12" x2="-1.2" y2="12" stroke="#f9c252" stroke-width="1.1" opacity="0.8" />
+    </g>
+
+    
+    <g transform="translate(306, 200) rotate(32)">
+      <rect x="-4.5" y="-17" width="9" height="34" rx="4.5" fill="url(#antherGrad)" stroke="#6e2c05" stroke-width="1.2" />
+      <line x1="-1.2" y1="-12" x2="-1.2" y2="12" stroke="#f9c252" stroke-width="1.1" opacity="0.8" />
+    </g>
+
+    
+    <g transform="translate(311, 258) rotate(-8)">
+      <rect x="-4.5" y="-17" width="9" height="34" rx="4.5" fill="url(#antherGrad)" stroke="#6e2c05" stroke-width="1.2" />
+      <line x1="-1.2" y1="-12" x2="-1.2" y2="12" stroke="#f9c252" stroke-width="1.1" opacity="0.8" />
+    </g>
+
+    
+    <g transform="translate(367, 210) rotate(-6)">
+      <rect x="-4.5" y="-17" width="9" height="34" rx="4.5" fill="url(#antherGrad)" stroke="#6e2c05" stroke-width="1.2" />
+      <line x1="-1.2" y1="-12" x2="-1.2" y2="12" stroke="#f9c252" stroke-width="1.1" opacity="0.8" />
+    </g>
+
+    
+    <g transform="translate(384, 240) rotate(8)">
+      <rect x="-4.5" y="-17" width="9" height="34" rx="4.5" fill="url(#antherGrad)" stroke="#6e2c05" stroke-width="1.2" />
+      <line x1="-1.2" y1="-12" x2="-1.2" y2="12" stroke="#f9c252" stroke-width="1.1" opacity="0.8" />
+    </g>
+
+    
+    <g transform="translate(363, 276) rotate(26)">
+      <rect x="-4.5" y="-17" width="9" height="34" rx="4.5" fill="url(#antherGrad)" stroke="#6e2c05" stroke-width="1.2" />
+      <line x1="-1.2" y1="-12" x2="-1.2" y2="12" stroke="#f9c252" stroke-width="1.1" opacity="0.8" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="155 250 290 165" width="290" height="165">
+  <defs>
+    <linearGradient id="whiteTier" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f3eef8" />
+      <stop offset="30%" stop-color="#ffffff" />
+      <stop offset="75%" stop-color="#faf7fc" />
+      <stop offset="100%" stop-color="#e5dced" />
+    </linearGradient>
+
+    <linearGradient id="purpleTier" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b3fa0" />
+      <stop offset="35%" stop-color="#8b5fbf" />
+      <stop offset="75%" stop-color="#7a4eb0" />
+      <stop offset="100%" stop-color="#532d80" />
+    </linearGradient>
+
+    <linearGradient id="standGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2dce8" />
+      <stop offset="35%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#f4f0f8" />
+      <stop offset="100%" stop-color="#cfc6d9" />
+    </linearGradient>
+
+    <linearGradient id="doveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b695db" />
+      <stop offset="50%" stop-color="#7c4fb3" />
+      <stop offset="100%" stop-color="#4e2a7a" />
+    </linearGradient>
+
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#2b1447" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <g id="tier-middle">
+    <path d="M 165,275 Q 165,258 183,258 L 417,258 Q 435,258 435,275 L 435,405 L 165,405 Z" 
+          fill="url(#purpleTier)" stroke="#5b328a" stroke-width="1.5"/>
+    <g fill="#ffffff" stroke="#d8cde3" stroke-width="1.2">
+      <circle cx="168" cy="402" r="6"/><circle cx="179" cy="402" r="6"/><circle cx="190" cy="402" r="6"/>
+      <circle cx="201" cy="402" r="6"/><circle cx="212" cy="402" r="6"/><circle cx="223" cy="402" r="6"/>
+      <circle cx="234" cy="402" r="6"/><circle cx="245" cy="402" r="6"/><circle cx="256" cy="402" r="6"/>
+      <circle cx="267" cy="402" r="6"/><circle cx="278" cy="402" r="6"/><circle cx="289" cy="402" r="6"/>
+      <circle cx="300" cy="402" r="6"/><circle cx="311" cy="402" r="6"/><circle cx="322" cy="402" r="6"/>
+      <circle cx="333" cy="402" r="6"/><circle cx="344" cy="402" r="6"/><circle cx="355" cy="402" r="6"/>
+      <circle cx="366" cy="402" r="6"/><circle cx="377" cy="402" r="6"/><circle cx="388" cy="402" r="6"/>
+      <circle cx="399" cy="402" r="6"/><circle cx="410" cy="402" r="6"/><circle cx="421" cy="402" r="6"/>
+      <circle cx="432" cy="402" r="6"/>
+    </g>
+    <path d="M 165,280 Q 195,330 230,280" fill="none" stroke="#9f78cf" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 165,280 Q 195,330 230,280" fill="none" stroke="#532b82" stroke-width="12" stroke-dasharray="3,6" opacity="0.5"/>
+    <path d="M 230,280 Q 300,348 370,280" fill="none" stroke="#9f78cf" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 230,280 Q 300,348 370,280" fill="none" stroke="#532b82" stroke-width="14" stroke-dasharray="3,7" opacity="0.5"/>
+    <path d="M 370,280 Q 405,330 435,280" fill="none" stroke="#9f78cf" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 370,280 Q 405,330 435,280" fill="none" stroke="#532b82" stroke-width="12" stroke-dasharray="3,6" opacity="0.5"/>
+    <path d="M 165,292 Q 195,345 230,285" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="1,7" stroke-linecap="round"/>
+    <path d="M 230,285 Q 300,362 370,285" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-dasharray="1,7.5" stroke-linecap="round"/>
+    <path d="M 230,288 Q 300,378 370,288" fill="none" stroke="#f0e8fa" stroke-width="3.5" stroke-dasharray="1,7" stroke-linecap="round"/>
+    <path d="M 370,285 Q 405,345 435,292" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="1,7" stroke-linecap="round"/>
+    <g fill="#ffffff" stroke="#cbbbe0" stroke-width="1">
+      <circle cx="230" cy="280" r="5"/><circle cx="224" cy="276" r="4"/><circle cx="236" cy="276" r="4"/>
+      <circle cx="225" cy="285" r="4"/><circle cx="235" cy="285" r="4"/>
+      <circle cx="370" cy="280" r="5"/><circle cx="364" cy="276" r="4"/><circle cx="376" cy="276" r="4"/>
+      <circle cx="365" cy="285" r="4"/><circle cx="375" cy="285" r="4"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 385 380 185" width="380" height="185">
+  <defs>
+    <linearGradient id="whiteTier" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f3eef8" />
+      <stop offset="30%" stop-color="#ffffff" />
+      <stop offset="75%" stop-color="#faf7fc" />
+      <stop offset="100%" stop-color="#e5dced" />
+    </linearGradient>
+
+    <linearGradient id="purpleTier" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b3fa0" />
+      <stop offset="35%" stop-color="#8b5fbf" />
+      <stop offset="75%" stop-color="#7a4eb0" />
+      <stop offset="100%" stop-color="#532d80" />
+    </linearGradient>
+
+    <linearGradient id="standGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2dce8" />
+      <stop offset="35%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#f4f0f8" />
+      <stop offset="100%" stop-color="#cfc6d9" />
+    </linearGradient>
+
+    <linearGradient id="doveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b695db" />
+      <stop offset="50%" stop-color="#7c4fb3" />
+      <stop offset="100%" stop-color="#4e2a7a" />
+    </linearGradient>
+
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#2b1447" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <g id="tier-bottom">
+    <path d="M 122,425 Q 122,405 142,405 L 458,405 Q 478,405 478,425 L 478,562 L 122,562 Z" 
+          fill="url(#whiteTier)" stroke="#dfd6e8" stroke-width="1.5"/>
+    <g fill="#ffffff" stroke="#d8cde3" stroke-width="1.2">
+      <circle cx="124" cy="556" r="7"/><circle cx="137" cy="556" r="7"/><circle cx="150" cy="556" r="7"/>
+      <circle cx="163" cy="556" r="7"/><circle cx="176" cy="556" r="7"/><circle cx="189" cy="556" r="7"/>
+      <circle cx="202" cy="556" r="7"/><circle cx="215" cy="556" r="7"/><circle cx="228" cy="556" r="7"/>
+      <circle cx="241" cy="556" r="7"/><circle cx="254" cy="556" r="7"/><circle cx="267" cy="556" r="7"/>
+      <circle cx="280" cy="556" r="7"/><circle cx="293" cy="556" r="7"/><circle cx="306" cy="556" r="7"/>
+      <circle cx="319" cy="556" r="7"/><circle cx="332" cy="556" r="7"/><circle cx="345" cy="556" r="7"/>
+      <circle cx="358" cy="556" r="7"/><circle cx="371" cy="556" r="7"/><circle cx="384" cy="556" r="7"/>
+      <circle cx="397" cy="556" r="7"/><circle cx="410" cy="556" r="7"/><circle cx="423" cy="556" r="7"/>
+      <circle cx="436" cy="556" r="7"/><circle cx="449" cy="556" r="7"/><circle cx="462" cy="556" r="7"/>
+      <circle cx="475" cy="556" r="7"/>
+    </g>
+    <g fill="#9e79c7" stroke="#6f489c" stroke-width="1">
+      <path d="M 140,510 Q 120,490 130,470 Q 150,485 140,510 Z"/>
+      <path d="M 245,515 Q 235,490 255,480 Q 265,500 245,515 Z"/>
+      <path d="M 355,495 Q 340,470 360,455 Q 375,475 355,495 Z"/>
+      <path d="M 415,435 Q 405,405 425,390 Q 440,415 415,435 Z"/>
+      <path d="M 455,475 Q 475,455 470,435 Q 445,450 455,475 Z"/>
+    </g>
+    <g transform="translate(260,535)">
+      <circle r="22" fill="#4f267a"/><circle r="16" fill="#633396" stroke="#3c1961" stroke-width="1.5"/>
+      <circle r="10" fill="#7742b0" stroke="#3c1961" stroke-width="1.5"/><circle r="4" fill="#3c1961"/>
+    </g>
+    <g transform="translate(325,535)">
+      <circle r="23" fill="#461e70"/><circle r="16" fill="#5d2d8f" stroke="#341257" stroke-width="1.5"/>
+      <circle r="10" fill="#743eb0" stroke="#341257" stroke-width="1.5"/><circle r="4" fill="#341257"/>
+    </g>
+    <g transform="translate(445,528)">
+      <circle r="21" fill="#461e70"/><circle r="15" fill="#5d2d8f" stroke="#341257" stroke-width="1.5"/>
+      <circle r="9" fill="#743eb0" stroke="#341257" stroke-width="1.5"/><circle r="4" fill="#341257"/>
+    </g>
+    <g transform="translate(195,532)">
+      <circle r="20" fill="#8c62bd"/><circle r="14" fill="#a27bd1" stroke="#683f99" stroke-width="1.5"/>
+      <circle r="8" fill="#b997e3" stroke="#683f99" stroke-width="1.5"/><circle r="3" fill="#ffffff"/>
+    </g>
+    <g transform="translate(390,532)">
+      <circle r="21" fill="#7b4eb0"/><circle r="15" fill="#9468c9" stroke="#59318a" stroke-width="1.5"/>
+      <circle r="9" fill="#ad84de" stroke="#59318a" stroke-width="1.5"/><circle r="3" fill="#ffffff"/>
+    </g>
+    <g transform="translate(360,492)">
+      <circle r="20" fill="#8c62bd"/><circle r="14" fill="#a27bd1" stroke="#683f99" stroke-width="1.5"/>
+      <circle r="8" fill="#b997e3" stroke="#683f99" stroke-width="1.5"/><circle r="3" fill="#ffffff"/>
+    </g>
+    <g transform="translate(430,482)">
+      <circle r="19" fill="#9c75c9"/><circle r="13" fill="#b592de" stroke="#71499e" stroke-width="1.5"/>
+      <circle r="7" fill="#cbb0eb" stroke="#71499e" stroke-width="1.5"/><circle r="3" fill="#ffffff"/>
+    </g>
+    <g transform="translate(148,525)">
+      <circle r="18" fill="#bfa1e0"/><circle r="12" fill="#d3bcf0" stroke="#8e69b8" stroke-width="1.2"/>
+      <circle r="4" fill="#ffffff"/>
+    </g>
+    <g transform="translate(295,502)">
+      <circle r="17" fill="#c7ace6"/><circle r="11" fill="#dbc5f5" stroke="#8e69b8" stroke-width="1.2"/>
+      <circle r="4" fill="#ffffff"/>
+    </g>
+    <g transform="translate(405,448)">
+      <circle r="18" fill="#bfa1e0"/><circle r="12" fill="#d3bcf0" stroke="#8e69b8" stroke-width="1.2"/>
+      <circle r="4" fill="#ffffff"/>
+    </g>
+    <g transform="translate(435,418)">
+      <circle r="15" fill="#cbb0eb"/><circle r="10" fill="#e0ccf7" stroke="#8e69b8" stroke-width="1.2"/>
+      <circle r="3" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>
