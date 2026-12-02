@@ -228,6 +228,122 @@
             ambient.appendChild(petal);
         }
     }
+    /* ---------------- Sonido ---------------- */
+    var BOING_SRC = 'musica/efecto/boing.mp3';
+    var MUSIC_SRC = 'musica/fondo/fondo.mp3';
+    var BOING_VOL = 0.3;
+    var MUSIC_VOL = 0.34;
+    var MUSIC_AT = 5.2; /* segundo en que termina la construcción */
+
+    var sound = {
+        music: null,
+        timers: [],
+        fade: null,
+        musicBlocked: false,
+        unlockArmed: false
+    };
+
+    function stopTimers() {
+        sound.timers.forEach(function (id) {
+            clearTimeout(id);
+        });
+        sound.timers = [];
+    }
+
+    function after(seconds, fn) {
+        sound.timers.push(setTimeout(fn, Math.round(seconds * 1000)));
+    }
+
+    function boing() {
+        var audio = new Audio(BOING_SRC);
+        audio.volume = BOING_VOL;
+        var attempt = audio.play();
+        if (attempt && attempt.catch) attempt.catch(function () {});
+    }
+
+    function fadeMusicTo(target) {
+        var music = sound.music;
+        if (!music) return;
+
+        if (sound.fade) {
+            clearInterval(sound.fade);
+            sound.fade = null;
+        }
+
+        var step = target > music.volume ? 0.02 : -0.04;
+        sound.fade = setInterval(function () {
+            var next = music.volume + step;
+            music.volume = step > 0 ? Math.min(target, next) : Math.max(target, next);
+
+            if ((step > 0 && music.volume >= target) || (step < 0 && music.volume <= target)) {
+                clearInterval(sound.fade);
+                sound.fade = null;
+            }
+        }, 80);
+    }
+
+    function armUnlock() {
+        if (sound.unlockArmed) return;
+        sound.unlockArmed = true;
+
+        var unlock = function () {
+            document.removeEventListener('pointerdown', unlock);
+            document.removeEventListener('keydown', unlock);
+            sound.unlockArmed = false;
+
+            /* Solo si el show ya terminó y la música sigue esperando el primer toque */
+            if (!sound.musicBlocked || !body.classList.contains('done')) return;
+            if (sound.music && !sound.music.paused) return;
+            startMusic();
+        };
+        document.addEventListener('pointerdown', unlock);
+        document.addEventListener('keydown', unlock);
+    }
+
+    function startMusic() {
+        if (!sound.music) {
+            sound.music = new Audio(MUSIC_SRC);
+            sound.music.loop = true;
+            sound.music.preload = 'auto';
+        }
+
+        var music = sound.music;
+        if (music.paused) music.currentTime = 0;
+
+        var attempt = music.play();
+        sound.musicBlocked = true; /* hasta que el navegador confirme */
+
+        if (!attempt || !attempt.then) {
+            sound.musicBlocked = false;
+            fadeMusicTo(MUSIC_VOL);
+            return;
+        }
+
+        attempt.then(function () {
+            sound.musicBlocked = false;
+            fadeMusicTo(MUSIC_VOL);
+        }).catch(function () {
+            sound.musicBlocked = true;
+            armUnlock();
+        });
+    }
+
+    function stopMusic() {
+        var music = sound.music;
+        if (!music) return;
+
+        fadeMusicTo(0);
+
+        var wait = setInterval(function () {
+            if (music.volume <= 0.001 || music.paused) {
+                clearInterval(wait);
+                if (!music.paused) music.pause();
+                music.currentTime = 0;
+            }
+        }, 60);
+        sound.timers.push(wait);
+    }
+
     var body = document.body;
     var doneTimer = null;
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -237,9 +353,12 @@
         void body.offsetWidth; /* reinicia las animaciones */
 
         clearTimeout(doneTimer);
+        stopTimers();
+        stopMusic();
 
         if (reduce.matches) {
             body.classList.add('done');
+            startMusic();
             return;
         }
 
@@ -247,6 +366,19 @@
         doneTimer = setTimeout(function () {
             body.classList.add('done');
         }, 5200);
+
+        /* Un "boing" por cada objeto que se coloca, con el mismo delay que su animación */
+        LAYERS.forEach(function (part) {
+            after(part.delay, boing);
+        });
+        FLOWERS.forEach(function (spec) {
+            after(spec.delay, boing);
+        });
+        LILIES.forEach(function (spec) {
+            after(spec.delay, boing);
+        });
+
+        after(MUSIC_AT, startMusic);
     }
 
     var replay = document.getElementById('replay');
